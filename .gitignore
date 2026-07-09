@@ -1,0 +1,16 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# Node / tooling (将来 textlint 等を導入する場合に備えて)
+node_modules/
+npm-debug.log*
+.pnpm-store/
+
+# ローカル一時ファイル
+tmp/
+*.bak
